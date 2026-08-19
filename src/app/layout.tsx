@@ -39,6 +39,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: ARTIST_URL,
   },
+  icons: {
+    icon: '/favicon.svg',
+  },
 }
 
 export const viewport: Viewport = {
